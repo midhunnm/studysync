@@ -1,0 +1,163 @@
+/* Background */
+body {
+  background-color: #f3f2ff;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.admin-dashboard {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.admin-dashboard h1 {
+  text-align: center;
+  color: #5c374c;
+  margin-bottom: 2rem;
+}
+
+/* Card container */
+.admin-card {
+  background: #ffe5d9;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.admin-card h2 {
+  margin-top: 0;
+  color: #5c374c;
+}
+
+/* Timetable grid */
+.timetable-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.day-box {
+  background: rgb(230, 202, 223);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.day-box h3 {
+  margin: 0 0 0.8rem;
+  color: #5c374c;
+}
+
+.period-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.5rem;
+}
+
+.period-row label {
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.period-row input {
+  padding: 0.4rem;
+  border-radius: 6px;
+  border: 1px solid #bdafb9;
+}
+
+/* Buttons */
+button {
+  background: #bdafb9;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+button:hover {
+  background: #a4959d;
+}
+
+/* Task input row */
+.task-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.task-input-row input[type="text"],
+.task-input-row input[type="date"] {
+  padding: 0.4rem;
+  border-radius: 6px;
+  border: 1px solid #bdafb9;
+}
+
+.task-input-row label {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.day-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.day-selector button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background:#5c374c;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.day-selector button:hover {
+  background: linear-gradient(135deg, #78f00980, #95ff00b9);
+}
+
+.day-selector .active-day {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-weight: bold;
+}
+
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.4);
+  padding: 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li input {
+  padding: 0.4rem;
+  border-radius: 6px;
+  border: 1px solid #bdafb9;
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+  .timetable-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .task-input-row {
+    flex-direction: column;
+  }
+}

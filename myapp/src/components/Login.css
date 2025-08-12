@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #ffdde1, #f8e0f4, #e0c3fc);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Center the login form */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Glassmorphism card */
+.login-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 350px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.login-title {
+  color: #5c374c;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Material UI input overrides */
+.input-field {
+  width: 100%;
+  margin-bottom: 1rem !important;
+}
+
+/* Gradient button style */
+.login-button {
+  background: linear-gradient(135deg, #b78390, #e0c3fc);
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.login-button:hover {
+  background: linear-gradient(135deg, #a76b80, #cbb0f0);
+  transform: translateY(-2px);
+}

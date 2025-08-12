@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #ffdde1, #f8e0f4, #e0c3fc);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.dashboard-container {
+  padding: 2rem;
+  color: #333;
+}
+
+.dashboard-heading {
+  color: #5c374c;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Layout rows */
+.dashboard-grid-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Card styling */
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dashboard-card h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #5c374c;
+}
+
+/* Toggle bar for days */
+.toggle-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.toggle-bar button {
+  flex: 1;
+  background: rgba(255,255,255,0.3);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 6px;
+  color: #333;
+  transition: background 0.3s ease;
+}
+
+.toggle-bar button.active {
+  background: #b78390;
+  color: white;
+}
+
+.toggle-bar button:hover {
+  background: rgba(183, 131, 144, 0.7);
+}
+
+/* Timetable list */
+.dashboard-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dashboard-card li {
+  background: rgba(255,255,255,0.3);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Tasks */
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255,255,255,0.3);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+
+.task-item.overdue {
+  background: rgba(255, 153, 153, 0.4);
+}
+
+.task-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.task-text {
+  font-weight: 600;
+}
+
+.due-date {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Pomodoro timer */
+.timer-display {
+  font-size: 2.2rem;
+  text-align: center;
+  margin: 1rem 0;
+  font-weight: bold;
+  color: #5c374c;
+}
+
+.dashboard-card button {
+  background: #b78390;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.dashboard-card button:hover {
+  background: #9f687a;
+}
+
+.dashboard-card button:disabled {
+  background: rgba(183, 131, 144, 0.5);
+  cursor: not-allowed;
+}
+
+/* Quote */
+blockquote {
+  font-style: italic;
+  margin: 0;
+  color: #333;
+}
+
+/* Progress Tracker */
+.dashboard-card p {
+  margin: 0;
+  font-weight: 500;
+  color: #5c374c;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 1rem;
+  }
+}

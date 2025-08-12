@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+
+.navbar {
+  background: linear-gradient(135deg, #ffdde1, #f8e0f4, #e0c3fc) !important;
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.nav-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.5rem;
+}
+
+.nav-title {
+  font-family: 'DM Serif Text', serif !important; /* Force override MUI */
+  font-weight: 400 !important;
+  font-style: normal !important;
+  letter-spacing: 0.5px !important;
+  font-size: 1.7rem !important;
+  color: #5c374c !important;
+}
+
+.nav-btn-group {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Pill buttons with dark violet text */
+.pill-btn {
+  padding: 8px 22px;
+  border-radius: 999px;
+  background: white;
+  color: #4b0082; /* dark violet */
+  border: 2px solid #4b0082;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.pill-btn:hover {
+  background: #f0e6fa;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+.pill-btn.filled {
+  background: #4b0082;
+  color: white;
+}
+
+.pill-btn.filled:hover {
+  background: #6a0dad;
+}
